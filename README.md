@@ -2,7 +2,7 @@
 
 **Published at IJCAI 2025** · [Paper](LINK-TO-PAPER)
 
-**Authors:** [Author 1], [Author 2], [Author 3], Asheesh Nellutla
+**Authors:** Saanidhya Vats, Asheesh Nellutla, Siva Sai Gopaal Praturi, Dr. Divya Chaudhary
 
 **My contribution:** model training and evaluation, including the fine-tuning runs for both experimental configurations and the BERTScore evaluation.
 
